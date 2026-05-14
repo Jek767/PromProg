@@ -1,0 +1,22 @@
+{
+  "OutputFoldersPerTargetSystem": {
+    "Local Machine": [
+      "out\\build\\x64-Debug",
+      "out\\install\\x64-Debug"
+    ]
+  },
+  "ExpandedNodes": [
+    "",
+    "\\modules",
+    "\\modules\\logger",
+    "\\modules\\logger\\include",
+    "\\modules\\logger\\src",
+    "\\modules\\user_interface",
+    "\\modules\\user_interface\\src",
+    "\\out",
+    "\\out\\build",
+    "\\tests"
+  ],
+  "SelectedNode": "\\app\\main.cpp",
+  "PreviewInSolutionExplorer": false
+}

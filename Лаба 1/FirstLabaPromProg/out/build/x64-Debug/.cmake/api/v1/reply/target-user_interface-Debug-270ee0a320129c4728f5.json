@@ -1,0 +1,190 @@
+{
+	"archive" : 
+	{
+		"commandFragments" : 
+		[
+			{
+				"fragment" : "/machine:x64",
+				"role" : "flags"
+			}
+		]
+	},
+	"artifacts" : 
+	[
+		{
+			"path" : "modules/user_interface/user_interface.lib"
+		}
+	],
+	"backtrace" : 2,
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"_add_library",
+			"add_library",
+			"target_link_libraries",
+			"target_include_directories"
+		],
+		"files" : 
+		[
+			"C:/Users/Jek/VCPKG/scripts/buildsystems/vcpkg.cmake",
+			"modules/user_interface/CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 1
+			},
+			{
+				"command" : 1,
+				"file" : 1,
+				"line" : 1,
+				"parent" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 653,
+				"parent" : 1
+			},
+			{
+				"command" : 2,
+				"file" : 1,
+				"line" : 12,
+				"parent" : 0
+			},
+			{
+				"command" : 3,
+				"file" : 1,
+				"line" : 4,
+				"parent" : 0
+			},
+			{
+				"command" : 3,
+				"file" : 1,
+				"line" : 7,
+				"parent" : 0
+			}
+		]
+	},
+	"codemodelVersion" : 
+	{
+		"major" : 2,
+		"minor" : 9
+	},
+	"compileDependencies" : 
+	[
+		{
+			"backtrace" : 3,
+			"id" : "data_processor::@93465f0a5076229fe05d"
+		},
+		{
+			"backtrace" : 3,
+			"id" : "logger::@2cc9821225229613fc3c"
+		}
+	],
+	"compileGroups" : 
+	[
+		{
+			"compileCommandFragments" : 
+			[
+				{
+					"fragment" : "/DWIN32 /D_WINDOWS /W3 /GR /EHsc /MDd /Zi /Ob0 /Od /RTC1 -std:c++14"
+				}
+			],
+			"includes" : 
+			[
+				{
+					"backtrace" : 4,
+					"path" : "C:/Users/Jek/source/repos/FirstLabaPromProg/modules/user_interface/include"
+				},
+				{
+					"backtrace" : 5,
+					"path" : "/include"
+				},
+				{
+					"backtrace" : 3,
+					"path" : "C:/Users/Jek/source/repos/FirstLabaPromProg/modules/data_processor/include"
+				},
+				{
+					"backtrace" : 3,
+					"path" : "C:/Users/Jek/source/repos/FirstLabaPromProg/modules/logger/include"
+				}
+			],
+			"language" : "CXX",
+			"languageStandard" : 
+			{
+				"backtraces" : 
+				[
+					2
+				],
+				"standard" : "14"
+			},
+			"sourceIndexes" : 
+			[
+				0
+			]
+		}
+	],
+	"dependencies" : 
+	[
+		{
+			"backtrace" : 3,
+			"id" : "logger::@2cc9821225229613fc3c"
+		},
+		{
+			"backtrace" : 3,
+			"id" : "data_processor::@93465f0a5076229fe05d"
+		}
+	],
+	"id" : "user_interface::@1bd7cbf42560c5e20107",
+	"interfaceLinkLibraries" : 
+	[
+		{
+			"backtrace" : 3,
+			"id" : "data_processor::@93465f0a5076229fe05d"
+		},
+		{
+			"backtrace" : 3,
+			"id" : "logger::@2cc9821225229613fc3c"
+		}
+	],
+	"linkLibraries" : 
+	[
+		{
+			"backtrace" : 3,
+			"id" : "data_processor::@93465f0a5076229fe05d"
+		},
+		{
+			"backtrace" : 3,
+			"id" : "logger::@2cc9821225229613fc3c"
+		}
+	],
+	"name" : "user_interface",
+	"nameOnDisk" : "user_interface.lib",
+	"paths" : 
+	{
+		"build" : "modules/user_interface",
+		"source" : "modules/user_interface"
+	},
+	"sourceGroups" : 
+	[
+		{
+			"name" : "Source Files",
+			"sourceIndexes" : 
+			[
+				0
+			]
+		}
+	],
+	"sources" : 
+	[
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "modules/user_interface/src/ui.cpp",
+			"sourceGroupIndex" : 0
+		}
+	],
+	"type" : "STATIC_LIBRARY"
+}

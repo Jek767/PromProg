@@ -1,0 +1,21 @@
+# ninja log v6
+1650	1704	7982018996921085	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-build	d9e6795b63b15526
+3	64	7982018980506416	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-mkdir	40c3e1daf22a5628
+64	1496	7982018994832510	C:/Users/Jek/source/repos/FirstLabaPromProg/out/build/x64-Debug/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-download	cf492cbc12e1cd89
+1496	1547	7982018995355477	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-update	f11d62ebffe6e3dc
+3	64	7982018980506416	C:/Users/Jek/source/repos/FirstLabaPromProg/out/build/x64-Debug/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-mkdir	40c3e1daf22a5628
+1548	1601	7982018995888383	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-patch	d64e2e9acf3d2b88
+64	1496	7982018994832510	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-download	cf492cbc12e1cd89
+1496	1547	7982018995355477	C:/Users/Jek/source/repos/FirstLabaPromProg/out/build/x64-Debug/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-update	f11d62ebffe6e3dc
+1548	1601	7982018995888383	C:/Users/Jek/source/repos/FirstLabaPromProg/out/build/x64-Debug/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-patch	d64e2e9acf3d2b88
+1601	1650	7982018996380317	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-configure	648e68c2ad9e4d14
+1809	1884	7982018998716015	CMakeFiles/googletest-populate-complete	7d3c7ac96edb43d0
+1601	1650	7982018996380317	C:/Users/Jek/source/repos/FirstLabaPromProg/out/build/x64-Debug/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-configure	648e68c2ad9e4d14
+1757	1809	7982018997974562	C:/Users/Jek/source/repos/FirstLabaPromProg/out/build/x64-Debug/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-test	718f0402d3fa651d
+1650	1704	7982018996921085	C:/Users/Jek/source/repos/FirstLabaPromProg/out/build/x64-Debug/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-build	d9e6795b63b15526
+1705	1757	7982018997449112	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-install	5a542ab61f2955ac
+1705	1757	7982018997449112	C:/Users/Jek/source/repos/FirstLabaPromProg/out/build/x64-Debug/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-install	5a542ab61f2955ac
+1757	1809	7982018997974562	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-test	718f0402d3fa651d
+1809	1884	7982018998716015	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-done	7d3c7ac96edb43d0
+1809	1884	7982018998716015	C:/Users/Jek/source/repos/FirstLabaPromProg/out/build/x64-Debug/_deps/googletest-subbuild/CMakeFiles/googletest-populate-complete	7d3c7ac96edb43d0
+1809	1884	7982018998716015	C:/Users/Jek/source/repos/FirstLabaPromProg/out/build/x64-Debug/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-done	7d3c7ac96edb43d0
